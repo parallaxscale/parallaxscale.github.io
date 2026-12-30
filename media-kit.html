@@ -26,7 +26,7 @@ p{margin:0 0 12px;font-size:17px}
 .btn{display:inline-block;margin-top:10px;background:#FF6B35;color:#0A0B0F;font-weight:700;text-decoration:none;padding:13px 22px;border-radius:999px}
 .note{font-size:13px;color:#8C8F99;margin-top:28px;text-align:center}
 @media(max-width:640px){.sts{grid-template-columns:1fr 1fr}.ofs{grid-template-columns:1fr}}
-</style></head><body><main class="wrap">
+#ask{position:fixed;left:0;right:0;bottom:0;z-index:9;background:#111a33;color:#eef3ff;border-top:2px solid #7cc4ff;padding:14px 20px;text-align:center;font-size:15px}#ask[hidden]{display:none}#ask p{margin:0 0 10px}#ask a{color:inherit}.pb{font:inherit;font-size:15px;padding:8px 22px;margin:0 6px;background:transparent;color:inherit;border:2px solid #7cc4ff;border-radius:8px;cursor:pointer}.pb:hover,.pb:focus-visible{background:#7cc4ff;color:#070b1a}.pv{margin:18px 0 0;font-size:13px;text-align:center}.pv a{color:inherit}body:has(#ask:not([hidden])){padding-bottom:150px!important}</style></head><body><main class="wrap">
 <a class="back" href="./">&larr; Parallax Scale links</a>
 <p class="kick">Media kit</p><h1>Parallax Scale</h1><p class="tag">The universe, to scale.</p>
 <h2>About</h2><p>Space told through real-world scale. Every video puts a planet, a star or a mission next to something you already know, from your street to the edge of the universe. Real NASA and ESA imagery, our own animation, a calm British narrator, a new video every day.</p>
@@ -37,4 +37,8 @@ p{margin:0 0 12px;font-size:17px}
 <h2>Good fit for</h2><p>Telescopes and binoculars, science kits and toys, books, education and learning apps, VPNs and software, museums, planetariums and space events.</p>
 <div class="cta"><h3>Let's work together</h3><p>Tell us about your brand and what you have in mind, and we'll come back with ideas and rates.</p><a class="btn" href="mailto:parallax@techygeekshome.info?subject=Parallax%20Scale%20partnership%20enquiry">parallax@techygeekshome.info</a></div>
 <p class="note">All paid content is clearly labelled as a paid partnership. Figures updated November 2026.</p>
-</main></body></html>
+<p class="pv"><a href="privacy.html">Privacy</a></p></main><div id="ask" role="region" aria-label="Visit counting" hidden><p>Can we count your visit with Google Analytics? It uses cookies. <a href="privacy.html">Privacy</a></p><button class="pb" type="button" onclick="choose('yes')">Yes</button><button class="pb" type="button" onclick="choose('no')">No</button></div>
+<script>function saved(){try{return localStorage.getItem('count')}catch(x){}}
+function choose(v){try{localStorage.setItem('count',v)}catch(x){}document.getElementById('ask').hidden=true;if(v=='yes')count();else{window['ga-disable-G-NQV93MLJBX']=true;document.cookie.split('; ').forEach(function(c){var n=c.split('=')[0];if(n.slice(0,3)=='_ga')document.cookie=n+'=;path=/;max-age=0;domain='+location.hostname})}}
+function count(){if(window.gtag)return;window.dataLayer=[];window.gtag=function(){dataLayer.push(arguments)};gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});gtag('js',new Date());gtag('config','G-NQV93MLJBX',{allow_google_signals:false,cookie_domain:location.hostname});var s=document.createElement('script');s.src='https://www.googletagmanager.com/gtag/js?id=G-NQV93MLJBX';document.head.appendChild(s)}
+if(saved()=='yes')count();else if(saved()!='no')document.getElementById('ask').hidden=false</script></body></html>
